@@ -1,0 +1,246 @@
+.navbar {
+  margin: 0 100px;
+  display: flex;
+  justify-content: space-between;
+}
+.container-fluid {
+  /* margin: 0 20px; */
+  display: flex;
+  /* justify-content: space-between;*/
+}
+.collapse {
+  padding-left: 300px ;
+} 
+
+.collapse .navbar-nav a:hover {
+  color: orangered;
+}
+
+/* .navbar {
+  margin: 0 0 0 22rem; !important;
+}
+.navbar-brand {
+  font-weight: 700;
+  font-size: 30px !important;
+}
+.nav-link {
+  font-size: 15px !important;
+} */
+
+.homies {
+  text-align: center;
+  padding: 20px;
+}
+
+.about {
+  text-align: center;
+  padding: 20px;
+}
+
+.card {
+  width: 18rem;
+}
+
+.hero {
+  background: url('./assets/hero1.jpg');
+  background-size: cover;
+  /* background: black; */
+  height: 80vh;
+  padding: 9rem 0 0 10rem;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 45px;
+  font-weight: 700;
+}
+
+.hero .btn1 {
+  background-color: transparent;
+  border: 1px solid white;
+  font-size: 13px;
+  height: 30px;
+  width: 180px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.hero .btn2 {
+  background-color: white;
+  border: 1px solid white;
+  font-size: 13px;
+  height: 30px;
+  width: 180px;
+  font-weight: 700;
+  color: black;
+  margin: 0 0 0 5px;
+}
+
+.Products-1 {
+  text-align: center;
+  margin: 20px 0px;
+}
+
+.Card-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  /* background-color: black; */
+}
+
+.card a {
+  text-decoration: none;
+}
+
+.card {
+  margin: 20px;
+  /* gap: 20px; */
+}
+
+.card span{
+  display: flex;
+  justify-content: center;
+}
+
+.card .btn1 {
+  background-color: black;
+  padding: 10px 12px;
+  color: white;
+  outline: none;
+  border: 2px solid black;
+  border-radius: 1px;
+  margin-left: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.card .btn1:hover {
+  background-color: rgb(40, 38, 38);
+  transform: scale(1.1);
+}
+.card .btn2 {
+  background-color: white;
+  padding: 10px 12px;
+  color: black;
+  outline: none;
+  border: 2px solid black;
+  border-radius: 1px;
+  margin-left: 12px;
+  font-weight: 600;
+}
+
+.card .btn2:hover {
+  background-color:#0d6efd;
+}
+
+.newsletter {
+  background: url('./assets/hero1.jpg');
+  background-size: cover;
+  height: 40vh;
+  color: white;
+  text-align: center;
+  padding-top: 50px;
+}
+
+.newsletter input{
+  background-color: transparent;
+  border: 2px solid white;
+  padding: 10px;
+  width: 500px;
+  color: white;
+  outline: none;
+  margin-top: 10px;
+}
+
+.newsletter input::placeholder {
+  color: white;
+}
+
+.newsletter button {
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 10px 14px;
+  gap: 10px;
+}
+
+.newsletter p {
+  margin-top: 10px;
+}
+
+.featured {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.single-product {
+  display: flex;
+}
+
+.single-product .single-product-img {
+  width: 50%;
+  margin-top: 30px;
+  margin-bottom: 50px;
+  /* margin-left: 30px; */
+}
+
+.single-product .single-product-img .product-img {
+  width: 90%;
+  margin: 10px;
+}
+
+.single-product .single-product-details {
+  width: 50%;
+  margin-top: 50px;
+}
+
+.single-product .single-product-details span {
+  display: flex;
+}
+
+.single-product .single-product-details span p {
+  margin-right: 20px;
+}
+
+.single-product .single-product-details .btn1 {
+  background-color: white;
+  padding: 6px 16px;
+  color: black;
+  outline: none;
+  border: 2px solid black;
+  border-radius: 1px;
+  font-weight: 700;
+  transition: 0.3s;
+  margin-right: 10px;
+}
+
+.single-product .single-product-details .btn1:hover {
+  background-color: black;
+  color: white;
+}
+
+.single-product .single-product-details .btn2 {
+  background-color: black;
+  padding: 6px 16px;
+  color: white;
+  outline: none;
+  border: 2px solid black;
+  border-radius: 1px;
+  font-weight: 700;
+  transition: 0.3s;
+  margin-right: 10px;
+}
+
+.single-product .single-product-details .btn2:hover {
+  background-color: white;
+  color: black;
+}
+
+.foot {
+  text-align: center;
+  background-color: black;
+  color: white;
+  font-size: 18px;
+  padding: 20px;
+  margin-bottom: 0;
+}
